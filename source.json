@@ -1,0 +1,30 @@
+{
+  "name": "Brazil · Sugar ethanol production",
+  "hosts": [
+    "app.powerbi.com",
+    "unicadata.com.br",
+    "wabi-brazil-south-api.analysis.windows.net"
+  ],
+  "credentials": [
+    "UNICA_REPORT_KEY"
+  ],
+  "steps": [
+    {
+      "name": "br_sugar_ethanol_production",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "UNICA_REPORT_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "BR_CRUSHING_VOLUMES_FORTNIGHTLY.csv",
+          "BR_ETHANOL_PRODUCTION_FORTNIGHTLY.csv",
+          "BR_SUGAR_PRODUCTION_FORTNIGHTLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
